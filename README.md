@@ -18,6 +18,7 @@
 <a href="mailto:kho5420@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=Gmail&logoColor=white&link=kho5420@gmail.com"></a></p>
 
 [![TokenPhage](https://api.tokenphage.com/badge/kho5420)](https://github.com/TOKENPHAGE)
+[![TokenPhage](https://api.tokenphage.com/badge/kho5420?theme=grass-claude)](https://github.com/TOKENPHAGE)
 
 <!--
 **kho5420/kho5420** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
