@@ -14,14 +14,12 @@
 ![](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=Git&logoColor=white)
 
 
-[![Velog](https://img.shields.io/badge/Velog-1DBF73?style=for-the-badge&logo=velog&logoColor=white)](https://velog.io/@kho5420)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kho5420@gmail.com)
 
 ## ✍️ Tech Blog
-[![](http://img.shields.io/badge/Velog-1DBF73?style=flat-square&logo=Vagrant&link=https://velog.io/@kho5420)](https://velog.io/@kho5420)
+[![Velog](https://img.shields.io/badge/Velog-1DBF73?style=for-the-badge&logo=velog&logoColor=white)](https://velog.io/@kho5420)
 
 ## 📧 Email
-<a href="mailto:kho5420@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=Gmail&logoColor=white&link=kho5420@gmail.com"></a></p>
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kho5420@gmail.com)
 
 [![TokenPhage](https://api.tokenphage.com/badge/kho5420)](https://github.com/TOKENPHAGE)
 [![TokenPhage](https://api.tokenphage.com/badge/kho5420?theme=grass-claude)](https://github.com/TOKENPHAGE)
