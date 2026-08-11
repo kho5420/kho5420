@@ -4,8 +4,6 @@
 
 # kho5420
 
-**서울에서 백엔드와 웹을 만듭니다. Python·Django·.NET으로 서버를 짓고, Vue로 화면을 붙입니다.**
-
 <br/>
 
 [![Velog](https://img.shields.io/badge/Velog-1DBF73?style=for-the-badge&logo=velog&logoColor=white)](https://velog.io/@kho5420)
