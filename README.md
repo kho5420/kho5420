@@ -13,6 +13,13 @@
 ![](https://shieldcn.dev/badge/AWS-232F3E.svg?logo=amazonaws&logoColor=fff&variant=branded)
 ![](https://shieldcn.dev/badge/Git-F05032.svg?logo=git&logoColor=fff&variant=branded)
 
+## 🌳 Commit Bonsai
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kho5420/kho5420/output/bonsai-dark.svg">
+  <img alt="kho5420's commit bonsai" src="https://raw.githubusercontent.com/kho5420/kho5420/output/bonsai-light.svg" width="544">
+</picture>
+
 ## ✍️ Tech Blog
 
 [![Velog](https://shieldcn.dev/badge/Velog-1DBF73.svg?logo=velog&logoColor=fff&size=lg&variant=branded)](https://velog.io/@kho5420)
